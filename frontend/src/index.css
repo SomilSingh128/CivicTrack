@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html, body {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-civic-50 text-civic-900 font-body antialiased;
+}
+
+h1, h2, h3, h4 {
+  @apply font-display;
+}
+
+/* Visible keyboard focus for accessibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid #14b88a;
+  outline-offset: 2px;
+}
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #a7ccd6; border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: #75aebd; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  border-radius: 1rem;
+  z-index: 0;
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-civic-700 px-5 py-2.5 text-sm font-semibold text-white shadow-card transition hover:bg-civic-800 focus-visible:outline-signal-500 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-civic-200 bg-white px-5 py-2.5 text-sm font-semibold text-civic-700 shadow-card transition hover:border-civic-400 hover:bg-civic-50;
+  }
+  .btn-accent {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-signal-500 px-5 py-2.5 text-sm font-semibold text-white shadow-card transition hover:bg-signal-600;
+  }
+  .card {
+    @apply rounded-2xl border border-civic-100 bg-white p-5 shadow-card;
+  }
+  .input-field {
+    @apply w-full rounded-xl border border-civic-200 bg-white px-4 py-2.5 text-sm text-civic-900 placeholder:text-civic-300 focus:border-signal-500 focus:outline-none focus:ring-2 focus:ring-signal-100;
+  }
+  .label-text {
+    @apply mb-1.5 block text-sm font-medium text-civic-700;
+  }
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold;
+  }
+}
