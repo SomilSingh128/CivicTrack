@@ -1,5 +1,4 @@
-# CivicTrack – Smart City Issue Management System
-
+# CivicTrack – SmartCity Issue Management System
 A full-stack civic-tech platform where citizens can report local issues (potholes, garbage, streetlights, water supply, etc.), track them through to resolution, and municipal staff can manage, assign, and resolve complaints through a dedicated admin portal.
 
 Built with **React + Vite + Tailwind CSS** on the frontend and **Node.js + Express + MongoDB** on the backend.
