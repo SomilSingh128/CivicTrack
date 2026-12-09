@@ -42,7 +42,7 @@ const LoginPage = () => {
             <Building2 size={20} />
           </span>
           <span className="font-display text-xl font-semibold text-civic-900">
-            Smart<span className="text-signal-600">City</span>
+            Civic<span className="text-signal-600">Track</span>
           </span>
         </Link>
 

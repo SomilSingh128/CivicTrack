@@ -1,5 +1,5 @@
 {
-  "name": "smartcity-backend",
+  "name": "civictrack-backend",
   "version": "1.0.0",
   "description": "Smart City Complaint Management System - Backend API",
   "main": "server.js",

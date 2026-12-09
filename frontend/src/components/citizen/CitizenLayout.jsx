@@ -28,7 +28,7 @@ const CitizenLayout = ({ children }) => {
               <Building2 size={18} />
             </span>
             <span className="font-display text-lg font-semibold text-civic-900">
-              Smart<span className="text-signal-600">City</span>
+              Civic<span className="text-signal-600">Track</span>
             </span>
           </Link>
 

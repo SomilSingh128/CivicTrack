@@ -11,7 +11,7 @@ const Footer = () => (
               <Building2 size={18} />
             </span>
             <span className="font-display text-lg font-semibold text-white">
-              Smart<span className="text-signal-400">City</span>
+              Civic<span className="text-signal-400">Track</span>
             </span>
           </div>
           <p className="mt-4 max-w-xs text-sm text-civic-300">
@@ -49,7 +49,7 @@ const Footer = () => (
       </div>
 
       <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-civic-700 pt-6 text-xs text-civic-400 sm:flex-row">
-        <p>© {new Date().getFullYear()} Smart City Complaint Management System. College demonstration project.</p>
+        <p>© {new Date().getFullYear()} CivicTrack - SmartCity Issue Management System.</p>
         <p>Built with React, Node.js &amp; MongoDB</p>
       </div>
     </div>

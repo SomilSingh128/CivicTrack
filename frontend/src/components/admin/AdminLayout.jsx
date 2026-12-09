@@ -35,7 +35,7 @@ const AdminLayout = ({ children }) => {
           <Building2 size={18} />
         </span>
         <span className="font-display text-lg font-semibold text-white">
-          Smart<span className="text-signal-400">City</span>
+          Civic<span className="text-signal-400">Track</span>
         </span>
       </Link>
       <p className="px-5 pb-4 text-xs font-medium uppercase tracking-wider text-civic-400">Municipal Admin</p>

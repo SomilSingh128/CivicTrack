@@ -42,7 +42,7 @@ const AdminLoginPage = () => {
             <ShieldCheck size={20} />
           </span>
           <span className="font-display text-xl font-semibold text-white">
-            Smart<span className="text-signal-400">City</span> Admin
+            Civic<span className="text-signal-400">Track</span> Admin
           </span>
         </Link>
 

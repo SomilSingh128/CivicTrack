@@ -41,7 +41,7 @@ const RegisterPage = () => {
     setLoading(true);
     try {
       const user = await register(form);
-      showToast(`Welcome to Smart City, ${user.name.split(' ')[0]}!`, 'success');
+      showToast(`Welcome to  CivicTrack, ${user.name.split(' ')[0]}!`, 'success');
       navigate('/dashboard');
     } catch (err) {
       setServerError(err.response?.data?.message || 'Registration failed. Please try again.');
@@ -66,7 +66,7 @@ const RegisterPage = () => {
             <Building2 size={20} />
           </span>
           <span className="font-display text-xl font-semibold text-civic-900">
-            Smart<span className="text-signal-600">City</span>
+            Civic<span className="text-signal-600">Track</span>
           </span>
         </Link>
 
